@@ -1,0 +1,22 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 640,
+      "height": 360,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "8/1",
+      "nb_frames": "8",
+      "start_time": "0.000000",
+      "duration": "1.000000"
+    }
+  ],
+  "format": {
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "tags": {
+      "major_brand": "isom"
+    }
+  }
+}

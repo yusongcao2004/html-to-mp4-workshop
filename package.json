@@ -1,0 +1,9 @@
+{
+  "name": "html-to-mp4-workshop",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright": "1.62.1" },
+  "optionalDependencies": { "@napi-rs/canvas": "0.1.100" }
+}

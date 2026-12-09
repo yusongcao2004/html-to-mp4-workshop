@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+frames/
+frame-*.png
+*.mp4
+/.encode.*
