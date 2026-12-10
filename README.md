@@ -1,5 +1,7 @@
 # HTML to MP4 workshop
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I draw a dot moving along a figure eight. A square flashes every half second. When I export the scene, I add a short tone on each flash. I check the finished movie because a complete set of frames can still produce a silent MP4.
 
 ## Preview and export
